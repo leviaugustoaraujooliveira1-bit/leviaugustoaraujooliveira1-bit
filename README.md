@@ -2,7 +2,7 @@
 
 **`Desenvolvedor`**
 
-Me chamo Levi Augusto Araujo Oliveira, tenho 19 anos e sou natural de Brasília. Concluir o ensino médio no CMB (Colégio Militar de Brasília). Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na faculdade SENAC. Busco aprender cada vez mais, para desenvolver minhas habilidades. Sou uma pessoa dedicada, responsável e comprometida com aquilo que eu faço. Procuro aproveitar as oportunidades para aprender, evoluir, desenvolver, tanto profissionalmente quanto pessoalmente.
+Eu me chamo Levi Augusto Araujo Oliveira, tenho 20 anos e sou natural de Brasília. Concluí o ensino médio no CMB (Colégio Militar de Brasília). Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na faculdade SENAC. Busco aprender cada vez mais, para desenvolver minhas habilidades. Sou uma pessoa dedicada, responsável e comprometida com aquilo que eu faço. Procuro aproveitar as oportunidades para aprender, evoluir, desenvolver, tanto profissionalmente quanto pessoalmente.
 
 ---
 
@@ -11,10 +11,10 @@ Me chamo Levi Augusto Araujo Oliveira, tenho 19 anos e sou natural de Brasília.
 <img 
     align="left" 
     alt="HTML"
-    title="HTML" 
+    title="HTML"
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-originalsvg"
 />
 <img 
     align="left" 
