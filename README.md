@@ -8,13 +8,6 @@ Eu me chamo Levi Augusto Araujo Oliveira, tenho 20 anos e sou natural de Brasíl
 
 ### 🤖 Linguagens e Tecnologias
 
-<img 
-    align="left" 
-    alt= "HTML"
-    title="HTML"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-originalsvg"
 />
 <img 
     align="left" 
